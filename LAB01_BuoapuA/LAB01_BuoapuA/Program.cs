@@ -1,4 +1,7 @@
-﻿
+﻿//Lab01 - Buoapu, A
+//CMPE1666 - Intermediate Programming
+
+
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -113,14 +116,15 @@ namespace LAB01_BuoapuA
                 ("$50", numOfFifty),
                 ("$20", numOfTwenty),
                 ("$10", numOfTen),
-                ("$5",  numOfFive),
-                ("$2",  numOfTwo),
-                ("$1",  numOfOne)
+                ("$5",  numOfFive)
+                
             };
 
 
             var coins = new List<(string label, int count)>
             {
+                ("$2",  numOfTwo),
+                ("$1",  numOfOne),
                 ("25c", numofQuarter),
                 ("10c", numofCent),
                 ("5c",  numofFiveCent)
@@ -142,7 +146,7 @@ namespace LAB01_BuoapuA
             int billY = y;
             foreach (var b in bills)
             {
-                if (b.count <= 0) continue;
+                //if (b.count <= 0) continue;
 
                 canvas.AddText($"{b.label}  x{b.count}", 14, leftX, billY, colW, 20, Color.White);
 
@@ -159,7 +163,7 @@ namespace LAB01_BuoapuA
             int coinY = y;
             foreach (var c in coins)
             {
-                if (c.count <= 0) continue;
+                //if (c.count <= 0) continue;
 
                 canvas.AddText($"{c.label}  x{c.count}", 14, rightX, coinY, colW, 20, Color.White);
 
